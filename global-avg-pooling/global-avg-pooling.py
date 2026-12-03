@@ -9,6 +9,5 @@ def global_avg_pool(x: list) -> np.ndarray:
     c = x.shape[0]
     h = x.shape[-2]
     w = x.shape[-1]
-    gap = 1/(h*w)*np.sum(np.sum(x , axis=-2) , axis=-1)
-    return gap
+    return 1/(h*w)*np.sum(np.sum(x , axis=-2) , axis=-1)
     pass
