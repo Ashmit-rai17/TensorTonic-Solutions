@@ -9,8 +9,8 @@ def bag_of_words_vector(tokens: list, vocab: list) -> np.ndarray:
     for i in vocab:
         bow[i] = 0
     for j in tokens:
-        if j not in bow:
-            bow[j] =0
+        bow[j] = 0
+    for j in tokens:
         bow[j] += 1
     for i in range(len(vocab)):
         vocab[i] = bow[vocab[i]]
